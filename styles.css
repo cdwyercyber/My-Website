@@ -20,6 +20,8 @@ body {
 /* headers styling */
 header {
     font-family: 'Orbitron', Arial, sans-serif;
+    white-space: nowrap;
+    font-size: clamp(1.5rem, 2vw, 3rem);
     background-color: #282626;
     color: #e0e0e0;
     text-align: center;
