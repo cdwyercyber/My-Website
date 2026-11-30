@@ -323,3 +323,10 @@ td {
     padding: 10px;
     border: 1px solid #585050;
 }
+
+.fa-skull-crossbones,
+.fa-circle-radiation {
+    color: #9a1717;
+    margin: 0 8px;
+    font-size: 1.2em;
+}
