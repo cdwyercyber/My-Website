@@ -221,7 +221,8 @@ footer {
     position: absolute;
     top: 102%;
     left: 0;
-    width: 100%;
+    right: 0;
+    width: auto;
     background-color: #1e1d1d;
     padding: 0;
     border-bottom: 2px solid #852626;
@@ -285,11 +286,11 @@ footer {
     }
 
     header h1 {
-        font-size: 6cqw;
+        font-size: 6vw;
     }
 
     header p {
-        font-size: 4cqw;
+        font-size: 4vw;
     }
 
 }
@@ -311,11 +312,11 @@ footer {
     }
     
     header h1 {
-        font-size: 6cqw;
+        font-size: 6vw;
     }
 
     header p {
-        font-size: 4cqw;
+        font-size: 4vw;
     }
 
 }
