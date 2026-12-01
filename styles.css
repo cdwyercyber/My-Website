@@ -320,12 +320,17 @@ footer {
     }
 
     #main-nav .dropdown-menu li {
-        min-height: 30px;
+       flex: 1;
     }
 
     #main-nav .dropdown-menu a {
-        font-size: 8px;
-        padding: 10px 5px;
+        font-size: 11px;
+        padding: 12px 1px;
+        white-space: normal;
+        min-height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
     }
 
 }
