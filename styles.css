@@ -28,14 +28,14 @@ header {
 }
 
 header h1 {
-    font-size: clamp(16px, 3.5vw, 60px);
+    font-size: min(4cqw, 60px);
     margin-bottom: 10px;
     white-space: nowrap;
 }
 
 header p {
     color: #bbbbbb;
-    font-size: clamp(14px, 2.5vw, 18px);
+    font-size: min(1.5cqw, 20px);
 }
 
 /* navigation menu styling */
@@ -259,9 +259,6 @@ footer {
         padding: 30px;
     }
 
-    header h1 {
-        font-size: 45px;
-    }
 
     .content-grid {
         grid-template-columns: 1fr;
