@@ -320,12 +320,12 @@ footer {
     }
 
     #main-nav .dropdown-menu li {
-        min-height: 55px;
+        min-height: 30px;
     }
 
     #main-nav .dropdown-menu a {
-        font-size: 13px;
-        padding: 20px 5px;
+        font-size: 8px;
+        padding: 10px 5px;
     }
 
 }
