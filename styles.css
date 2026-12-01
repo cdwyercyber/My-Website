@@ -277,11 +277,19 @@ footer {
     }
 
     header {
-        padding: 20px;
+        padding: 15px;
     }
 
     #home-content section {
         flex-basis: 100%;
+    }
+
+    header h1 {
+        font-size: 6cqw;
+    }
+
+    header p {
+        font-size: 4cqw;
     }
 
 }
@@ -298,6 +306,17 @@ footer {
         padding: 8px 2px;
     }
     
+    header {
+        padding: 15px;
+    }
+    
+    header h1 {
+        font-size: 6cqw;
+    }
+
+    header p {
+        font-size: 4cqw;
+    }
 
 }
 
