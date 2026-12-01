@@ -20,8 +20,6 @@ body {
 /* headers styling */
 header {
     font-family: 'Orbitron', Arial, sans-serif;
-    white-space: nowrap;
-    font-size: clamp(1.5rem, 2vw, 3rem);
     background-color: #282626;
     color: #e0e0e0;
     text-align: center;
@@ -30,13 +28,14 @@ header {
 }
 
 header h1 {
-    font-size: 60px;
+    font-size: clamp(16px, 3.5vw, 60px);
     margin-bottom: 10px;
+    white-space: nowrap;
 }
 
 header p {
     color: #bbbbbb;
-    font-size: 18px;
+    font-size: clamp(14px, 2.5vw, 18px);
 }
 
 /* navigation menu styling */
