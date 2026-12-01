@@ -213,7 +213,7 @@ footer {
 
 /* dropdown menu */
 #main-nav li.dropdown {
-    position: relative;
+    position: static;
 }
 
 .dropdown-menu {
@@ -301,11 +301,6 @@ footer {
     #main-nav a {
         font-size: 14px;
         padding: 12px 2px;
-    }
-
-    #main-nav .dropdown-menu a {
-        font-size: 10px;
-        padding: 8px 2px;
     }
     
     header {
