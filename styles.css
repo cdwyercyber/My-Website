@@ -324,10 +324,10 @@ footer {
     }
 
     #main-nav .dropdown-menu a {
-        font-size: 11px;
+        font-size: 8px;
         padding: 12px 1px;
         white-space: normal;
-        min-height: 40px;
+        min-height: 20px;
         display: flex;
         align-items: center;
         justify-content: center;
