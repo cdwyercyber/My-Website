@@ -362,8 +362,9 @@ footer {
     }
 
     #main-nav .fa-chevron-down {
-        font-size: 0.55em;
-        margin: 0 1px;
+        font-size: 0.5em;
+        margin-left: 0.5px;
+        margin-right: 0.5px;
     }
 
     /* dropdown menu */
