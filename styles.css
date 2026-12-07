@@ -338,6 +338,47 @@ footer {
 
 }
 
+/* mini phones and smaller screens */
+@media (max-width: 380px) {
+
+    /* header */
+    header {
+        padding: 12px 8px;
+    }
+
+    header h1 {
+        font-size: 3.5vw;
+    }
+
+    header p {
+        font-size: 2.5vw;
+    }
+
+    /* navigation */
+    #main-nav a {
+        font-size: 11px;
+        padding: 10px 0;
+        letter-spacing: -0.4px;
+    }
+
+    #main-nav .fa-chevron-down {
+        font-size: 0.65em;
+        margin: 0 1px;
+    }
+
+    /* dropdown menu */
+    #main-nav .dropdown-menu a {
+        font-size: 8px;
+        padding: 10px 1px;
+    }
+
+    /* main content */
+    main {
+        padding: 15px;
+    }
+
+}
+
 
 
 
