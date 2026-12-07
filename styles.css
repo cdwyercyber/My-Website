@@ -303,6 +303,11 @@ footer {
         padding: 12px 2px;
     }
 
+    #main-nav .fa-chevron-down {
+        font-size: 0.65em;
+        margin: 0 2px;
+    }
+
 
     header {
         padding: 15px 10px;
